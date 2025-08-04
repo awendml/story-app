@@ -1,0 +1,22 @@
+@use '../abstracts/variables' as var;
+@use '../abstracts/mixins' as mix;
+.story-card {
+  border: 1px solid var.$secondary-color;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background-color: #fff;
+
+  &:hover {
+    @include mix.box-shadow(0 4px 10px rgba(0, 0, 0, 0.1));
+  }
+
+  h5 {
+    color: var.$primary-color;
+    font-weight: bold;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: var.$secondary-color;
+  }
+}

@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title><%= htmlWebpackPlugin.options.title %> | Story app</title>
+  </head>
+  <body>
+    <header>
+      <nav-app brandName="<%= brandName %>"></nav-app>
+    </header>
+ 
+  <main class="container mt-4">
+    <h2 class="mb-4">Cerita Pengguna</h2>
+    
+    <div id="storyList" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"></div>
+  </main>
+ 
+    <footer>
+      <div class="main-footer bg-success">
+        <div class="container px-3 py-4">
+          <footer-app></footer-app>
+        </div>
+      </div>
+    </footer>
+    <!-- Transaction Detail Modal -->
+    <modal-transaction
+      title="Rincian Transaksi"
+      class="modal fade"
+      id="recordDetailModal"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      tabindex="-1"
+    ></modal-transaction>
+  </body>
+</html>

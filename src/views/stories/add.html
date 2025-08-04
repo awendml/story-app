@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title><%= htmlWebpackPlugin.options.title %> | Story App</title>
+  </head>
+  <body>
+    <header>
+      <nav-app brandName="<%= brandName %>"></nav-app>
+    </header>
+
+    <main>
+      <div class="main-content">
+        <div class="container py-5">
+          <h1 class="mb-3">Tambah Story</h1>
+          <form class="row g-3" id="addStoryForm" novalidate>
+            <!-- Nama -->
+
+
+            <!-- Deskripsi -->
+            <div class="col-12">
+              <label for="storyDescription" class="form-label">Deskripsi</label>
+              <textarea-with-validation
+                inputId="storyDescription"
+                value=""
+                invalidFeedbackMessage="Deskripsi wajib diisi"
+                required
+              ></textarea-with-validation>
+            </div>
+
+            <!-- Foto -->
+            <div class="col-12">
+              <label for="storyPhoto" class="form-label">Foto</label>
+              <input-image-with-preview
+                inputId="storyPhoto"
+                defaultImageAlt="Foto Story"
+                invalidFeedbackMessage="Foto wajib diunggah"
+                required
+              ></input-image-with-preview>
+            </div>
+
+            <!-- Submit -->
+            <div class="col-12 text-end">
+              <button class="btn btn-success" type="submit">Simpan Story</button>
+            </div>
+          </form>
+
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="main-footer bg-light">
+        <div class="container px-3 py-4">
+          <footer-app></footer-app>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
